@@ -1,6 +1,6 @@
-# SimpleChatSystem
+# Simple Chat System
 
-SimpleChatSystem is a lightweight chat system built using Python sockets. It allows multiple clients to connect to a server and exchange messages in real-time over a local network (LAN) or localhost. This project is ideal for learning about socket programming, threading, and basic networked applications.
+Simple Chat System is a lightweight chat system built using Python sockets. It allows multiple clients to connect to a server and exchange messages in real-time over a local network (LAN) or localhost. This project is ideal for learning about socket programming, threading, and basic networked applications.
 
 ## Features
 - Multi-client support: Multiple users can join and chat simultaneously.
@@ -17,7 +17,7 @@ SimpleChatSystem is a lightweight chat system built using Python sockets. It all
 1. Clone the repository (or download the files):
    ```
    git clone https://github.com/redskull-0x00/Simple_Chat_System.git
-   cd SimpleChatSystem
+   cd Simple_Chat_System
    ```
 
 2. Ensure you have the two main files:
@@ -71,11 +71,11 @@ Update the `HOST` variable at the top of both scripts before running. The `PORT`
    - Use 'exit' or Ctrl+C to disconnect a client.
    - Server broadcasts messages with sender info (e.g., [192.168.1.100:12345] > Hello!).
 
+![Multi-Client Chat](screenshots/multi_client.png)
+
 4. **Shutdown**:
    - On the server: Press Ctrl+C to gracefully shut down and notify clients.
    - Clients will detect server disconnection and exit.
-
-![Multi-Client Chat](screenshots/multi_client.png)
 
 ![Server Shutdown](screenshots/server_shutdown.png)
 
